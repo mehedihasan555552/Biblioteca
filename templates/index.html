@@ -1,0 +1,36 @@
+{% extends 'base.html'%}
+
+{% load static %}
+{% block content %}
+
+
+
+    <div class="container my-5">
+
+     
+
+        <div class="row">
+          
+            <a type="button" href="{% url 'allbooks' %}" class="btn btn-primary btn-lg my-3">Reserve Books</a>
+         
+         
+            <a type="button"  href="{% url 'unreserve' %}" class="btn btn-primary btn-lg">Return Books</a>
+         
+         
+  
+        </div>
+
+    
+
+      
+
+      
+
+    </div>
+
+
+
+{% endblock %}
+
+
+

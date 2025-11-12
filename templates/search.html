@@ -1,0 +1,37 @@
+
+{% extends 'base.html'%}
+
+{% load static %}
+{% block content %}
+
+
+
+<div class="container">
+    <div class="col-md-16">
+        <div class="row">
+
+            {% for book in  books %}
+
+                <div class="col-lg-6">
+                    <br>
+                    <div class="card card-body">
+                        <h3>Book Name : {{book.title}}</h3>
+                    
+                        <hr>
+                        <h4> Author Name : {{book.author}}</h4>
+                        <hr>
+                        <h4> Author Name : {{book.genre}}</h4>
+                        <hr>
+                        <h4> Author Name : {{book.isbn}}</h4>
+                        <hr>
+                        <a class="btn btn-sm btn-warning" href="">Borrow Book</a>
+
+                    </div>
+                </div>
+         {% endfor %}
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}

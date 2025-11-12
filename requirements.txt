@@ -1,0 +1,6 @@
+Django
+Pillow
+whitenoise
+gunicorn
+django-crispy-forms
+crispy-bootstrap5
